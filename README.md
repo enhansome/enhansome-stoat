@@ -59,7 +59,7 @@ An awesome list of things for Stoat, the chat app that's truly built with you in
 
 ## 🤖 Bots
 
-* [revcord](https://github.com/mayudev/revcord) ⭐ 137 | 🐛 14 | 🌐 TypeScript | 📅 2026-03-16 - Discord bridge with setup through commands. Supports edits, images, embeds etc.
+* [revcord](https://github.com/mayudev/revcord) ⭐ 137 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-29 - Discord bridge with setup through commands. Supports edits, images, embeds etc.
 * [Remix](https://github.com/remix-bot/stoat) ⭐ 46 | 🐛 45 | 🌐 JavaScript | 📅 2026-10-30 - An advanced music bot that supports YouTube, Spotify, and Soundcloud.
 * [Borgar](https://github.com/shaksternano/borgar) ⭐ 13 | 🐛 2 | 🌐 Kotlin | 📅 2026-10-19 - A Discord and Stoat bot for making fun image edits.
 * [CartelBot](https://github.com/HamBone999/CartelBot_Stoat) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-07-15 - An Econ Bot that is based around making your own Cartel, rise up in the ranks today.
@@ -87,4 +87,4 @@ For a full list of clients with more information, check out the [Stoat Clients p
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
