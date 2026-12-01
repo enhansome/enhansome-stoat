@@ -22,12 +22,12 @@ An awesome list of things for Stoat, the chat app that's truly built with you in
 
 * [Revoice.js](https://github.com/ShadowLp174/revoice.js) ⭐ 21 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-04 - A library for interacting with voice channels on Stoat.
 * [Revolt Uploader](https://github.com/ShadowLp174/revolt-uploader) ⭐ 8 | 🐛 0 | 🌐 JavaScript | 📅 2026-03-04 - A utility package that allows you to add attachments to messages.
-* [Stoatx](https://github.com/stoatx-ts/stoatx) ⭐ 7 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27 - A library built around making bot development easier with an object-oriented client and decorator framework.
+* [Stoatx](https://github.com/stoatx-ts/stoatx) ⭐ 7 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - A library built around making bot development easier with an object-oriented client and decorator framework.
 * [stoat.js](https://www.npmjs.com/package/stoat.js) - Official JavaScript library for Stoat.
 
 ### C\#
 
-* [StoatSharp](https://github.com/FluxpointDev/StoatSharp) ⭐ 25 | 🐛 2 | 🌐 C# | 📅 2026-07-08 - C# lib with all the events and easy to use design.
+* [StoatSharp](https://github.com/FluxpointDev/StoatSharp) ⭐ 25 | 🐛 0 | 🌐 C# | 📅 2026-07-08 - C# lib with all the events and easy to use design.
 * [Revolt.NET](https://www.nuget.org/packages/Revolt.Net/) - The .NET library for Stoat.
 
 ### Go
@@ -59,7 +59,7 @@ An awesome list of things for Stoat, the chat app that's truly built with you in
 
 ## 🤖 Bots
 
-* [revcord](https://github.com/mayudev/revcord) ⭐ 137 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-29 - Discord bridge with setup through commands. Supports edits, images, embeds etc.
+* [revcord](https://github.com/mayudev/revcord) ⭐ 137 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01 - Discord bridge with setup through commands. Supports edits, images, embeds etc.
 * [Remix](https://github.com/remix-bot/stoat) ⭐ 46 | 🐛 45 | 🌐 JavaScript | 📅 2026-10-30 - An advanced music bot that supports YouTube, Spotify, and Soundcloud.
 * [Borgar](https://github.com/shaksternano/borgar) ⭐ 13 | 🐛 2 | 🌐 Kotlin | 📅 2026-10-19 - A Discord and Stoat bot for making fun image edits.
 * [CartelBot](https://github.com/HamBone999/CartelBot_Stoat) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-07-15 - An Econ Bot that is based around making your own Cartel, rise up in the ranks today.
@@ -77,7 +77,7 @@ For a full list of clients with more information, check out the [Stoat Clients p
 
 * [Clerotri](https://github.com/upryzing/clerotri) ⭐ 190 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-26 - Stoat client for Android and web, built with React Native.
 * [Refork](https://github.com/alexjyong/android) ⭐ 20 | 🐛 9 | 🌐 Kotlin | 📅 2026-02-11 - Fork of the Android Stoat client with QOL features and de-googled phone support.
-* [Avia Client](https://github.com/AvaLilac/for-desktop) ⭐ 12 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-25 - Fork of the Destkop/Web App to add Plugins/QuickCSS/Themes Support to stoat
+* [Avia Client](https://github.com/AvaLilac/for-desktop) ⭐ 12 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - Fork of the Destkop/Web App to add Plugins/QuickCSS/Themes Support to stoat
 * [UStoat](https://github.com/spyro24/ustoat) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-09-05 - A Stoat client writen in Python.
 * [ReviteRevived](https://github.com/ReviteRevived/revite) ⭐ 9 | 🐛 9 | 🌐 TypeScript | 📅 2026-06-03 - Fork of the For Legacy Web client with improvements.
 
@@ -87,4 +87,4 @@ For a full list of clients with more information, check out the [Stoat Clients p
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
